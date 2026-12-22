@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>峰鸟网_户外装备评测推荐_露营徒步运动社区</title>
+<meta name="description" content="峰鸟网是聚焦户外装备评测、露营徒步路线与运动社区的垂直平台，提供真实测评、选购指南与玩家交流。">
+<meta name="keywords" content="峰鸟网,户外装备评测,露营徒步,运动社区,户外装备推荐">
+<meta name="author" content="峰鸟网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="峰鸟网_户外装备评测推荐_露营徒步运动社区">
+<meta property="og:description" content="峰鸟网聚焦户外装备评测、露营徒步路线与运动社区，提供真实测评、选购指南与玩家交流。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.fengniao-net.example/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#14513f;
+  --brand-light:#e6f2ee;
+  --accent:#e07a3f;
+  --accent-light:#fdeee4;
+  --ink:#1c2b27;
+  --ink-soft:#4a5b56;
+  --line:#d7e2de;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,60,48,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--brand),#3f9c80);display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:700;box-shadow:0 4px 12px rgba(31,111,92,.28)}
+.logo small{display:block;font-size:.62rem;font-weight:500;color:var(--ink-soft);letter-spacing:.16em}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;font-weight:600;
+}
+.main-nav ul{display:flex;align-items:center;gap:.15rem;list-style:none}
+.main-nav a{
+  display:block;padding:.5rem .75rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);outline:none}
+.main-nav a.active{color:var(--brand-dark);background:var(--brand-light)}
+.header-cta{
+  background:var(--brand);color:#fff !important;padding:.5rem 1rem !important;border-radius:10px;
+}
+.header-cta:hover{background:var(--brand-dark) !important}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    linear-gradient(115deg,rgba(15,58,46,.93),rgba(31,111,92,.82) 55%,rgba(224,122,63,.72)),
+    url('https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  padding:5.2rem 0 4.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:.4rem;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:.28rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.05em;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.28;font-weight:800;margin-bottom:1rem}
+.hero h1 span{color:#ffd9b8}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.9);max-width:38rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:11px;font-weight:700;
+  font-size:.96rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c8662e;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,122,63,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.8rem .9rem;text-align:center}
+.hero-stats b{display:block;font-size:1.45rem;color:#ffd9b8;line-height:1.3}
+.hero-stats span{font-size:.78rem;color:rgba(255,255,255,.82)}
+.hero-card{background:rgba(255,255,255,.96);color:var(--ink);border-radius:18px;padding:1.2rem;box-shadow:0 18px 42px rgba(5,30,22,.28)}
+.hero-card h2{font-size:1.05rem;margin-bottom:.7rem;color:var(--brand-dark)}
+.search-box{display:flex;gap:.5rem;margin-bottom:.7rem}
+.search-box input{
+  flex:1;min-width:0;padding:.62rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  background:#fbfdfc;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.search-box button{background:var(--brand);color:#fff;border:none;border-radius:10px;padding:.62rem 1.05rem;font-weight:700;font-size:.9rem}
+.search-box button:hover{background:var(--brand-dark)}
+.search-hint{font-size:.8rem;color:var(--ink-soft);min-height:1.3rem}
+.quick-tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.6rem}
+.quick-tags button{
+  background:var(--brand-light);color:var(--brand-dark);border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .75rem;font-size:.8rem;font-weight:600;transition:.2s;
+}
+.quick-tags button:hover{background:var(--brand);color:#fff}
+
+/* Sections */
+section{padding:4.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2.2rem}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.35;margin:.35rem 0 .7rem;color:var(--brand-dark)}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* Value cards */
+.values{background:var(--card)}
+.value-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
+.value-card{
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;background:#fbfdfc;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.value-card:hover,.value-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8d0}
+.value-icon{width:44px;height:44px;border-radius:12px;background:var(--accent-light);color:var(--accent);display:grid;place-items:center;font-size:1.25rem;font-weight:800;margin-bottom:.8rem}
+.value-card h3{font-size:1.06rem;margin-bottom:.45rem;color:var(--brand-dark)}
+.value-card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* Review / filter */
+.reviews{background:var(--bg)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;font-weight:600;transition:.2s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-bar button.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.review-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 2px 10px rgba(20,60,48,.05);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.review-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.review-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.review-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.review-card:hover .thumb img{transform:scale(1.05)}
+.badge{position:absolute;top:.7rem;left:.7rem;background:rgba(20,81,63,.92);color:#fff;font-size:.72rem;font-weight:700;padding:.2rem .6rem;border-radius:8px;letter-spacing:.04em}
+.review-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.review-body h3{font-size:1.05rem;margin-bottom:.4rem;color:var(--brand-dark);line-height:1.45}
+.review-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.meta-row{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.8rem;color:#7b8c87}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .7rem;font-size:.8rem;font-weight:600;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act-btn.liked,.act-btn.saved{background:var(--accent-light);border-color:#f0c3a2;color:var(--accent)}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2.5rem 1rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* Guides */
+.guides{background:var(--card)}
+.guide-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:1.8rem;align-items:start}
+.guide-main{display:grid;gap:1.1rem}
+.guide-item{border-left:4px solid var(--brand);background:#fbfdfc;border-radius:0 12px 12px 0;padding:1.05rem 1.2rem;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:.2s}
+.guide-item:hover{background:var(--brand-light)}
+.guide-item h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.32rem}
+.guide-item p{font-size:.88rem;color:var(--ink-soft)}
+.aside-panel{background:linear-gradient(160deg,var(--brand-dark),#2b7f68);color:#fff;border-radius:18px;padding:1.5rem;position:sticky;top:84px}
+.aside-panel h3{font-size:1.1rem;margin-bottom:.6rem}
+.aside-panel p{font-size:.88rem;color:rgba(255,255,255,.86);margin-bottom:1rem}
+.aside-list{list-style:none;display:grid;gap:.55rem;font-size:.86rem}
+.aside-list li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:9px;padding:.5rem .75rem}
+.aside-panel .btn{margin-top:1.1rem;width:100%;justify-content:center;background:var(--accent)}
+
+/* Route table-ish grid */
+.routes{background:var(--bg)}
+.route-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.route-card{background:#fff;border-radius:var(--radius);padding:1.25rem;border:1px solid var(--line);transition:.2s}
+.route-card:hover{box-shadow:var(--shadow);transform:translateY(-4px);border-color:#bfd8d0}
+.route-card h3{font-size:1.04rem;color:var(--brand-dark);margin-bottom:.35rem;display:flex;justify-content:space-between;gap:.5rem}
+.route-card h3 em{font-style:normal;font-size:.76rem;background:var(--accent-light);color:var(--accent);padding:.12rem .55rem;border-radius:7px;white-space:nowrap;align-self:center}
+.route-card p{font-size:.88rem;color:var(--ink-soft)}
+.route-spec{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.8rem}
+.route-spec span{font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);border-radius:7px;padding:.16rem .55rem}
+
+/* FAQ */
+.faq{background:var(--card)}
+.faq-list{display:grid;gap:.7rem;max-width:52rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fbfdfc}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .chev{transition:transform .25s;color:var(--accent);font-weight:800}
+.faq-item.open .faq-q .chev{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+
+/* Community / CTA */
+.community{background:linear-gradient(120deg,#14513f,#2b7f68);color:#fff}
+.community-inner{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.community h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:.8rem}
+.community p{color:rgba(255,255,255,.88);font-size:.96rem}
+.community-form{background:rgba(255,255,255,.96);border-radius:16px;padding:1.3rem;color:var(--ink)}
+.community-form label{display:block;font-size:.82rem;font-weight:700;color:var(--brand-dark);margin-bottom:.3rem}
+.community-form input,.community-form select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;font-size:.9rem;background:#fff;
+  margin-bottom:.9rem;color:var(--ink);
+}
+.community-form input:focus,.community-form select:focus{outline:2px solid var(--brand);outline-offset:1px}
+.community-form .btn-primary{width:100%;justify-content:center}
+.form-msg{font-size:.82rem;color:var(--brand-dark);min-height:1.4rem;margin-top:.5rem}
+
+/* Footer */
+.site-footer{background:#0f2f26;color:rgba(255,255,255,.8);padding:3rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin-bottom:.75rem}
+.site-footer ul{list-style:none;display:grid;gap:.42rem}
+.site-footer a:hover{color:#ffd9b8}
+.footer-brand p{margin-top:.6rem;color:rgba(255,255,255,.7);font-size:.86rem;max-width:22rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:rgba(255,255,255,.62)}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;
+  padding:.65rem 1.2rem;border-radius:11px;font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;display:grid;place-items:center;box-shadow:0 6px 18px rgba(20,60,48,.3);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .guide-layout{grid-template-columns:1fr}
+  .aside-panel{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .community-inner{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav ul{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.2rem;display:none;
+    box-shadow:0 12px 22px rgba(20,60,48,.1);
+  }
+  .main-nav.open ul{display:flex}
+  .main-nav a{padding:.65rem .8rem}
+  .hero{padding:3.4rem 0 3.2rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .header-inner .header-cta{display:none}
+  section{padding:3rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{flex-wrap:wrap}
+  .search-box button{width:100%}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .logo small{display:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"峰鸟网",
+  "url":"https://www.fengniao-net.example/",
+  "description":"峰鸟网聚焦户外装备评测、露营徒步路线与运动社区，提供真实测评、选购指南与玩家交流。",
+  "slogan":"让每一次出发都有可靠装备",
+  "foundingDate":"2018-05-12",
+  "logo":"https://www.fengniao-net.example/logo.png",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "email":"hello@fengniao-net.example",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"峰鸟网",
+  "url":"https://www.fengniao-net.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.fengniao-net.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="峰鸟网 首页">
+      <span class="logo-mark" aria-hidden="true">峰</span>
+      <span>峰鸟网<small>OUTDOOR REVIEW &amp; COMMUNITY</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#values">平台亮点</a></li>
+        <li><a href="#reviews">装备评测</a></li>
+        <li><a href="#guides">选购指南</a></li>
+        <li><a href="#routes">线路推荐</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community" class="header-cta">加入峰鸟</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">◆ 真实测评 · 线路数据 · 玩家共创</span>
+        <h1>峰鸟网：用真实评测帮你挑对每一件<span>户外装备</span></h1>
+        <p>从城市近郊的轻量徒步到三天两夜的露营穿越，峰鸟网把装备参数、实测表现、使用场景和玩家口碑整合在一起，让你在出发前就心里有数。这里没有浮夸的广告词，只有可复现的测试、可核对的线路信息与真实的使用体验。</p>
+        <div class="hero-actions">
+          <a href="#reviews" class="btn btn-primary">查看热门评测 →</a>
+          <a href="#routes" class="btn btn-ghost">探索精选线路</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3,800+</b><span>已测装备条目</span></div>
+          <div><b>640+</b><span>实地线路记录</span></div>
+          <div><b>26,000+</b><span>活跃玩家成员</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>快速检索峰鸟网装备库</h2>
+        <div class="search-box">
+          <input type="search" id="heroSearch" placeholder="输入装备名、品牌或用途，如“轻量帐篷”" aria-label="搜索装备评测">
+          <button type="button" id="heroSearchBtn">搜索</button>
+        </div>
+        <p class="search-hint" id="searchHint">支持按装备名称、用途、类别进行前端即时筛选。</p>
+        <div class="quick-tags" id="quickTags">
+          <button type="button" data-q="帐篷">帐篷</button>
+          <button type="button" data-q="背包">背包</button>
+          <button type="button" data-q="冲锋衣">冲锋衣</button>
+          <button type="button" data-q="登山鞋">登山鞋</button>
+          <button type="button" data-q="炉具">炉具</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="values" id="values">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why 峰鸟网</span>
+        <h2>峰鸟网凭什么成为户外玩家的参考坐标</h2>
+        <p>户外装备决定的不只是舒适度，更是安全边界。峰鸟网坚持“先实测、再结论”的原则，把每一件装备放回真实环境里检验，并将测试条件、使用限制与替代建议一并公开，帮助用户做出更稳妥的选择。</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">测</div>
+          <h3>统一标准实测</h3>
+          <p>所有装备在相同温区、风速与载重条件下测试，记录重量、收纳体积、防水表现与耐久损耗，数据可横向对比。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">真</div>
+          <h3>长周期跟踪</h3>
+          <p>单次开箱只是开始。峰鸟网对重点装备做三个月以上的跟踪记录，把面料衰减、扣具松动等问题提前告知用户。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">路</div>
+          <h3>线路与装备匹配</h3>
+          <p>每条线路附带海拔曲线、补水点与天气窗口建议，并给出推荐装备清单，让路线与装备形成完整方案。</p>
+        </article>
+        <article class="value-card">
+          <div class="value-icon" aria-hidden="true">社</div>
+          <h3>玩家共同维护</h3>
+          <p>成员可提交补充实测、纠正参数与分享使用心得，经编辑复核后进入公开资料库，让信息持续保持新鲜。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Reviews</span>
+        <h2>本期峰鸟网热门装备评测</h2>
+        <p>以下条目均来自峰鸟网编辑实测与成员补充记录。点击标签可筛选类别，点赞与收藏会记录当前浏览状态，方便你回来后继续查看。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="评测类别筛选">
+        <button type="button" class="active" data-cat="all">全部</button>
+        <button type="button" data-cat="露营">露营</button>
+        <button type="button" data-cat="徒步">徒步</button>
+        <button type="button" data-cat="服饰">服饰</button>
+        <button type="button" data-cat="配件">配件</button>
+      </div>
+
+      <div class="review-grid" id="reviewGrid">
+
+        <article class="review-card" data-cat="露营" data-title="轻量双人帐篷 露营 防风 防水">
+          <div class="thumb">
+            <span class="badge">编辑实测</span>
+            <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=800&q=80" alt="草地上的轻量双人露营帐篷实景">
+          </div>
+          <div class="review-body">
+            <h3>轻量双人帐篷：1.6kg 机身的抗风与透气平衡</h3>
+            <p>在海拔 1200 米的草甸连续三晚，夜间最低 4℃ 并伴随 6 级阵风。帐篷骨架在侧风下形变可控，双层结构的内壁凝露量明显低于同类单层产品，适合春秋露营与海拔较低的徒步营地。</p>
+            <div class="meta-row"><span>露营 · 112 分钟实测</span><span>2026-11-28</span></div>
+            <div class="card-actions">
+              <button type="button" class="act-btn like-btn" data-count="86">♥ 赞 <span class="num">86</span></button>
+              <button type="button" class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-cat="徒步" data-title="40升登山背包 徒步 背负 透气">
+          <div class="thumb">
+            <span class="badge">长测 90 天</span>
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="登山者背着四十升徒步背包行走在山路上">
+          </div>
+          <div class="review-body">
+            <h3>40 升登山背包：背板透气与 12kg 载重建言</h3>
+            <p>连续 90 天的使用记录显示，髋带缓冲在 10kg 以内表现稳定；当载重超过 14kg 时，肩带压力开始明显上升。我们建议将它定位为单日或两日线路主力包，重装穿越需搭配更厚背垫的型号。</p>
+            <div class="meta-row"><span>徒步 · 90 天跟踪</span><span>2026-11-20</span></div>
+            <div class="card-actions">
+              <button type="button" class="act-btn like-btn" data-count="134">♥ 赞 <span class="num">134</span></button>
+              <button type="button" class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-cat="服饰" data-title="三层压胶冲锋衣 防风 防水 透气">
+          <div class="thumb">
+            <span class="badge">雨天实测</span>
+            <img src="https://images.unsplash.com/photo-1518623489648-a173ef7824f3?auto=format&fit=crop&w=800&q=80" alt="穿着冲锋衣的行进者在雾气中穿越山脊">
+          </div>
+          <div class="review-body">
+            <h3>三层压胶冲锋衣：暴雨一小时的接缝密封表现</h3>
+            <p>在 8℃ 中雨连续行进 65 分钟，肩部与袖口接缝未见渗水，内层衣物保持干爽。透气方面在快走时腋下拉链需要打开，否则后背上部会有明显闷热。整体适合作为高海拔徒步与山地骑行的外层防护。</p>
+            <div class="meta-row"><span>服饰 · 雨天实测</span><span>2026-11-15</span></div>
+            <div class="card-actions">
+              <button type="button" class="act-btn like-btn" data-count="97">♥ 赞 <span class="num">97</span></button>
+              <button type="button" class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-cat="徒步" data-title="中帮登山鞋 防滑 支撑 徒步">
+          <div class="thumb">
+            <span class="badge">碎石路段</span>
+            <img src="https://images.unsplash.com/photo-1544966503-7cc5ac882d5f?auto=format&fit=crop&w=800&q=80" alt="登山鞋踩在碎石与土混合的山间小道上">
+          </div>
+          <div class="review-body">
+            <h3>中帮登山鞋：湿滑石板与碎石坡的抓地对比</h3>
+            <p>测试覆盖湿石板、砂砾与松散碎石三类路面。湿石板上的橡胶配方表现最好，脚踝支撑足以应对 15kg 以上负重；但鞋底偏硬，首次上脚需要 2 至 3 次短途带法磨合，不建议新鞋直接走长线。</p>
+            <div class="meta-row"><span>徒步 · 多路面测试</span><span>2026-11-09</span></div>
+            <div class="card-actions">
+              <button type="button" class="act-btn like-btn" data-count="71">♥ 赞 <span class="num">71</span></button>
+              <button type="button" class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-cat="露营" data-title="便携炉具 露营 煮水 火力">
+          <div class="thumb">
+            <span class="badge">低温测试</span>
+            <img src="https://images.unsplash.com/photo-1504851149312-7a075b496cc7?auto=format&fit=crop&w=800&q=80" alt="露营桌上正在使用的便携炉具与煮水壶">
+          </div>
+          <div class="review-body">
+            <h3>便携炉具：3℃ 环境烧开 1 升水的用时记录</h3>
+            <p>在 3℃ 微风环境下，1 升冷水从 5℃ 烧至滚沸耗时约 3 分 40 秒，火力调节区间较细，适合需要小火慢煮的营地餐。缺点是抗风性一般，开阔地带必须搭配挡风板使用，否则效率下降明显。</p>
+            <div class="meta-row"><span>露营 · 低温测试</span><span>2026-11-02</span></div>
+            <div class="card-actions">
+              <button type="button" class="act-btn like-btn" data-count="58">♥ 赞 <span class="num">58</span></button>
+              <button type="button" class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="review-card" data-cat="配件" data-title="头灯 照明 续航 配件">
+          <div class="thumb">
+            <span class="badge">夜行实测</span>
+            <img src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=800&q=80" alt="夜间山野中点到点照亮地面的户外头灯">
+          </div>
+          <div class="review-body">
+            <h3>头灯：夜行照度与低温续航的取舍</h3>
+            <p>高亮档模式下地面有效照明距离超过 60 米，但续航只能维持约 3 小时；切换至中档后可持续 9 小时以上，更适合作为整夜夜间行进的主力设置。我们建议额外携带备用电池，并提前熟悉低电量提示逻辑。</p>
+            <div class="meta-row"><span>配件 · 夜间实测</span><span>2026-10-27</span></div>
+            <div class="card-actions">
+              <button type="button" class="act-btn like-btn" data-count="63">♥ 赞 <span class="num">63</span></button>
+              <button type="button" class="act-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" style="display:none">没有找到匹配的评测条目，试试更换关键词或切换类别标签。</p>
+    </div>
+  </section>
+
+  <!-- Guides -->
+  <section class="guides" id="guides">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Buying Guide</span>
+        <h2>峰鸟网装备选购指南：把钱花在关键处</h2>
+        <p>装备不是越贵越好，而是要与你真实的使用场景匹配。下面这些建议来自峰鸟网多年积累的评测结论，围绕重量、防护、耐用与预算四个维度展开，适合初次入门或准备升级装备的玩家参考。</p>
+      </div>
+      <div class="guide-layout">
+        <div class="guide-main">
+          <article class="guide-item">
+            <h3>先定场景，再定预算</h3>
+            <p>单日轻徒步的核心诉求是轻与透气，硬壳冲锋衣往往不是必需；多日穿越则需要把防护、保暖和备用电源一起纳入预算。峰鸟网建议先用线路类型筛选装备，再比较参数，避免为用不上的性能付费。</p>
+          </article>
+          <article class="guide-item">
+            <h3>重量账要按“总背负”算</h3>
+            <p>很多新手只关注帐篷重量，却忽略了睡袋、气垫和餐具的累计。把全部装备摊开称重，按“单件不超过总目标重量 20%”的原则调整，往往比换一个更贵的背包更有效。</p>
+          </article>
+          <article class="guide-item">
+            <h3>防水看接缝，不看标签数字</h3>
+            <p>面料标称的防水指数只是参考，真正决定体验的是接缝压胶工艺、拉链结构和帽檐设计。峰鸟网的雨天实测会专门记录接缝部位，这也是我们最看重的一项数据。</p>
+          </article>
+          <article class="guide-item">
+            <h3>鞋子与背包必须亲自试</h3>
+            <p>足型和背长因人而异，网上的评分只能缩小范围，不能替代试穿。试鞋时穿你实际会用的袜子，并留出下坡时脚趾活动的空间；试背包时按真实载重装水袋与衣物，调整髋带后再判断。</p>
+          </article>
+          <article class="guide-item">
+            <h3>耐用性决定长期成本</h3>
+            <p>一件能修、能补、配件可更换的装备，通常比便宜的消耗品更划算。峰鸟网在长测中会关注扣具、拉链与修补片设计，帮助用户判断一件装备是否值得长期持有。</p>
+          </article>
+        </div>
+        <aside class="aside-panel">
+          <h3>峰鸟网编辑推荐清单</h3>
+          <p>按不同线路类型整理的入门组合，可直接作为采购参考：</p>
+          <ul class="aside-list">
+            <li>单日轻徒步：越野鞋 + 20L 日包 + 2L 水具</li>
+            <li>两天一夜露营：双层帐篷 + 5℃ 睡袋 + 气垫</li>
+            <li>高海拔穿越：硬壳 + 中层 + 中高帮鞋</li>
+            <li>冬季营地：低温炉具 + 挡风板 + 备用气罐</li>
+          </ul>
+          <a href="#community" class="btn btn-primary">获取完整清单</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Routes -->
+  <section class="routes" id="routes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Trails</span>
+        <h2>峰鸟网精选线路：把装备放进真实地形</h2>
+        <p>线路线报由峰鸟网成员实地记录并持续更新，包含海拔变化、补给条件与天气窗口。以下线路按难度递进，适合作为装备测试与周末出行的参考方案。</p>
+      </div>
+      <div class="route-grid">
+        <article class="route-card">
+          <h3>青岚山脊轻徒步 <em>入门</em></h3>
+          <p>全程约 9 公里，累计爬升 480 米，山脊视野开阔。补水点集中在起终点，建议携带 1.5L 以上饮水，后半段为碎石路面，需要一双抓地稳定的中帮鞋。</p>
+          <div class="route-spec"><span>单日</span><span>9km</span><span>爬升480m</span><span>春秋最佳</span></div>
+        </article>
+        <article class="route-card">
+          <h3>雾凇谷双日穿越 <em>进阶</em></h3>
+          <p>约 22 公里，需在谷地营地过夜。夜间温差可达 12℃，推荐携带防风双层帐篷与标称 5℃ 睡袋。线路中段无信号，需提前离线保存地图并携带备用电源。</p>
+          <div class="route-spec"><span>两天</span><span>22km</span><span>温差大</span><span>需营地</span></div>
+        </article>
+        <article class="route-card">
+          <h3>雪线垭口环线 <em>挑战</em></h3>
+          <p>约 34 公里，最高点海拔 3200 米。垭口风力常年偏大，硬壳、抓绒中层与手套为必备装备；建议预留天气缓冲日，避免在午后强风时段通过暴露路段。</p>
+          <div class="route-spec"><span>三天</span><span>34km</span><span>3200m</span><span>需防风雪</span></div>
+        </article>
+        <article class="route-card">
+          <h3>溪畔营地周末线 <em>亲子</em></h3>
+          <p>约 6 公里，路况平缓，适合家庭露营与新手熟悉扎营流程。营地离水近，夜间潮湿明显，防潮垫与防蚊用品建议提前准备，炉具使用需注意挡风。</p>
+          <div class="route-spec"><span>单日/露营</span><span>6km</span><span>亲水</span><span>新手友好</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于峰鸟网的常见问题</h2>
+        <p>以下是玩家在使用峰鸟网与选购装备时最常提出的问题，点击问题即可展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>峰鸟网的评测数据是怎么来的？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>峰鸟网的评测由编辑团队在统一标准的实地场景下完成，记录重量、体积、防水与耐用表现，并结合成员长期使用反馈。所有测试条件与限制都会在评测中说明，便于横向对比。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>普通玩家可以投稿或补充评测吗？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>可以。峰鸟网设有成员投稿入口，提交时请写明使用场景、时长与环境条件。编辑复核通过后会标注来源，并纳入对应装备的资料页。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>新手第一次露营应该优先买什么？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>优先顺序建议为：防潮垫与睡袋、帐篷、照明、饮水和炉具。保暖与防潮直接决定睡眠质量与安全，帐篷可以按季节先租后买，等确认使用频率后再升级。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>峰鸟网的线路信息会更新吗？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>会。线路的补给点、路况与营地开放情况由成员持续反馈，编辑定期核对更新。出行前建议再看一次最新路况提示，并结合当地天气预报调整计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何参与峰鸟网的装备话题讨论？</span>
+            <span class="chev" aria-hidden="true">＋</span>
+          </button>
+          <div class="faq-a"><p>在页面下方填写信息加入峰鸟社区，即可接收每周装备话题与线路更新。成员也可以在评测页通过点赞与收藏标记关注的内容，方便后续查阅。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community -->
+  <section class="community" id="community">
+    <div class="container community-inner">
+      <div>
+        <h2>加入峰鸟网，和 26,000+ 户外玩家一起出发</h2>
+        <p>每周我们都会推送最新的装备实测、线路更新与营地提示。你可以选择自己关注的方向，我们会把与你相关的评测和路线优先整理给你。所有内容均以真实体验为基础，不替你决定，只帮你判断。</p>
+      </div>
+      <form class="community-form" id="communityForm" novalidate>
+        <label for="cfName">你的昵称</label>
+        <input type="text" id="cfName" name="name" placeholder="例如：山脊上的风" required>
+        <label for="cfInterest">最关注的户外方向</label>
+        <select id="cfInterest" name="interest">
+          <option value="露营装备">露营装备</option>
+          <option value="徒步线路">徒步线路</option>
+          <option value="服饰防护">服饰防护</option>
+          <option value="轻量化技巧">轻量化技巧</option>
+        </select>
+        <label for="cfEmail">接收更新的邮箱</label>
+        <input type="email" id="cfEmail" name="email" placeholder="name@example.com" required>
+        <button type="submit" class="btn btn-primary">提交加入申请</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>峰鸟网</h4>
+        <p>峰鸟网是聚焦户外装备评测、露营徒步线路与运动社区的垂直平台，坚持先实测再结论，让每一次出发都有可靠装备相伴。</p>
+      </div>
+      <div>
+        <h4>平台栏目</h4>
+        <ul>
+          <li><a href="#values">平台亮点</a></li>
+          <li><a href="#reviews">装备评测</a></li>
+          <li><a href="#guides">选购指南</a></li>
+          <li><a href="#routes">线路推荐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>玩家服务</h4>
+        <ul>
+          <li><a href="#community">加入社区</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#reviews">装备标签筛选</a></li>
+          <li><a href="#routes">线路数据记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="mailto:hello@fengniao-net.example">hello@fengniao-net.example</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 峰鸟网 · 户外装备评测与运动社区</span>
+      <span>页面内容以实测与玩家反馈为基础，出行请以当地实时信息为准。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索与筛选 ---------- */
+  var heroSearch = document.getElementById('heroSearch');
+  var heroSearchBtn = document.getElementById('heroSearchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var reviewGrid = document.getElementById('reviewGrid');
+  var emptyTip = document.getElementById('emptyTip');
+  var cards = Array.prototype.slice.call(reviewGrid.querySelectorAll('.review-card'));
+  var filterBar = document.getElementById('filterBar');
+  var activeCat = 'all';
+  var activeKeyword = '';
+
+  function normalize(s){ return (s || '').trim().toLowerCase(); }
+
+  function applyFilter(){
+    var kw = normalize(activeKeyword);
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      card.style.display = show ? 'flex' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    if(kw){
+      searchHint.textContent = shown > 0
+        ? ('已找到 ' + shown + ' 条与“' + activeKeyword + '”相关的评测。')
+        : ('未找到与“' + activeKeyword + '”匹配的评测，请尝试其他关键词。');
+    } else {
+      searchHint.textContent = '支持按装备名称、用途、类别进行前端即时筛选。';
+    }
+  }
+
+  function doSearch(){
+    activeKeyword = heroSearch.value;
+    applyFilter();
+    if(normalize(activeKeyword)){
+      document.getElementById('reviews').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+
+  heroSearchBtn.addEventListener('click', doSearch);
+  heroSearch.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  heroSearch.addEventListener('input', function(){
+    activeKeyword = heroSearch.value;
+    applyFilter();
+  });
+
+  document.getElementById('quickTags').addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    heroSearch.value = btn.getAttribute('data-q');
+    doSearch();
+  });
+
+  filterBar.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    filterBar.querySelectorAll('button').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    activeCat = btn.getAttribute('data-cat');
+    applyFilter();
+  });
+
+  /* ---------- 点赞 ---------- */
+  reviewGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var cur = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = cur - 1;
+        showToast('已取消点赞');
+      } else {
+        likeBtn.classList.add('liked');
+        numEl.textContent = cur + 1;
+        showToast('感谢你的认可，已点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已收藏到你的清单');
+      }
+      return;
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        var ob = other.querySelector('.faq-q');
+        if(ob) ob.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- 社区表单 ---------- */
+  var form = document.getElementById('communityForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cfName').value.trim();
+    var email = document.getElementById('cfEmail').value.trim();
+    if(!name){
+      formMsg.textContent = '请填写你的昵称。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent = '请填写有效的邮箱地址。';
+      return;
+    }
+    formMsg.textContent = '提交成功！我们已将 ' + email + ' 加入更新列表。';
+    showToast('加入成功，欢迎来到峰鸟网');
+    form.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始筛选 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
